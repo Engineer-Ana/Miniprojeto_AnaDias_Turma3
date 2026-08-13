@@ -1,0 +1,19 @@
+# Arquivos de Dados
+*.csv
+Varejo.csv
+
+# Jupyter Notebook e Google Colab
+.ipynb_checkpoints/
+
+# Caches do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações do VS Code ou Mac
+.vscode/
+.DS_Store
+
+# Ambientes Virtuais
+.venv/
+venv/
